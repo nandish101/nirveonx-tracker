@@ -1,5 +1,3 @@
-# NirveonX AI-Powered Fleet & Delivery Tracker
-
 A MERN stack logistics dashboard for tracking delivery drivers and orders in real time.
 
 # Features
